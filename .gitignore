@@ -1,0 +1,24 @@
+# CMake
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeConfigureLog.yaml
+cmake_install.cmake
+Makefile
+
+# MSVC Build Artifacts
+*.exe
+*.ilk
+*.pdb
+*.obj
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# OpenCV artifacts
+opencv_*.dll
+
+# Logs
+*.txt
+*.log
