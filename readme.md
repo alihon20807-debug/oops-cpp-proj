@@ -4,6 +4,16 @@
   <a href="https://github.com/alihon20807-debug/oops-cpp-proj" style="color: #276d54; text-decoration: none; font-family: monospace; font-weight: bold;">
     🔗 github.com/alihon20807-debug/oops-cpp-proj
   </a>
+
+  <div style="margin: 15px 0;">
+    <span style="display: inline-block; background: #E8EAF6; color: #1A237E; padding: 5px 15px; border-radius: 50px; font-family: monospace; font-size: 0.85em; border: 1px solid #C5CAE9; margin: 4px;">
+      <b style="letter-spacing: 0.5px;">Ali Hussain Zawriya</b> <span style="opacity: 0.6;">|</span> 25BAI0195
+    </span>
+    <span style="display: inline-block; background: #E0F2F1; color: #00695C; padding: 5px 15px; border-radius: 50px; font-family: monospace; font-size: 0.85em; border: 1px solid #B2DFDB; margin: 4px;">
+      <b style="letter-spacing: 0.5px;">Chittaraksh Abhinay</b> <span style="opacity: 0.6;">|</span> 25BCE2706
+    </span>
+  </div>
+  
   <hr style="border: 0; height: 1px; background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 137, 123, 0.75), rgba(0, 0, 0, 0));">
 </div>
 
