@@ -10,7 +10,7 @@
       <b style="letter-spacing: 0.5px;">Ali Hussain Zawriya</b> <span style="opacity: 0.6;">|</span> 25BAI0195
     </span>
     <span style="display: inline-block; background: #E0F2F1; color: #00695C; padding: 5px 15px; border-radius: 50px; font-family: monospace; font-size: 0.85em; border: 1px solid #B2DFDB; margin: 4px;">
-      <b style="letter-spacing: 0.5px;">Chittaraksh Abhinay</b> <span style="opacity: 0.6;">|</span> 25BCE2706
+      <b style="letter-spacing: 0.5px;">Chitraksh Abhinay Gutti</b> <span style="opacity: 0.6;">|</span> 25BCE2706
     </span>
   </div>
   
