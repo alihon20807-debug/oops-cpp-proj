@@ -1,10 +1,14 @@
 <div align="center">
   <h1 style="color: #283593; border-bottom: 3px solid #00897B; padding-bottom: 10px;">Shape and Color Detection System</h1>
   <p style="font-size: 1.2em; color: #5C6BC0; font-weight: bold; letter-spacing: 1px;">Advanced Computer Vision Implementation in C++</p>
+  <a href="https://github.com/alihon20807-debug/oops-cpp-proj" style="color: #276d54; text-decoration: none; font-family: monospace; font-weight: bold;">
+    🔗 github.com/alihon20807-debug/oops-cpp-proj
+  </a>
   <hr style="border: 0; height: 1px; background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 137, 123, 0.75), rgba(0, 0, 0, 0));">
 </div>
 
 ## <span style="color: #1A237E;">1. Abstract</span>
+
 The <b style="color: #00897B;">"Shape and Color Detection System"</b> is a computer vision application designed to automatically identify geometric shapes and their corresponding colors from digital images. Utilizing the <b style="color: #FF7043;">OpenCV library</b> in C++, the system processes input images through a pipeline of noise reduction, edge detection, and contour analysis. Additionally, by analyzing the <b style="color: #C2185B;">HSV (Hue, Saturation, Value)</b> color space, the system classifies objects with surgical precision.
 
 ## <span style="color: #1A237E;">2. Introduction</span>
